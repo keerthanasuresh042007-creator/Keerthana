@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  line-height: 1.6;
+  background-color: #f4f9ff; /* Soft blue-white background */
+  color: #2d2d2d;
+}
+
+header {
+  background: #1976d2; /* Bright blue */
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffcc80; /* Orange hover */
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #ef6c00; /* Orange headings */
+}
+
+.project {
+  background: #ffffff;
+  margin-top: 20px;
+  padding: 15px;
+  border-left: 5px solid #1976d2; /* Blue border */
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: 'Nunito', sans-serif;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #1976d2; /* Blue focus */
+  box-shadow: 0 0 5px rgba(25, 118, 210, 0.4);
+}
+
+form button {
+  padding: 12px 20px;
+  background: #ef6c00; /* Orange button */
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background-color: #d84315; /* Darker orange hover */
+}
+
+footer {
+  text-align: center;
+  background: #1976d2;
+  color: white;
+  padding: 15px 0;
+  margin-top: 30px;
+}
